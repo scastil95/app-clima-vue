@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "nombre": "Antofagasta"
+    },
+    {
+        "id": 2,
+        "nombre": "Arica"
+    },
+    {
+        "id": 3,
+        "nombre": "Calama"
+    },
+    {
+        "id": 4,
+        "nombre": "Chillán"
+    },
+    {
+        "id": 5,
+        "nombre": "Concepción"
+    },
+    {
+        "id": 6,
+        "nombre": "Copiapó"
+    },
+    {
+        "id": 7,
+        "nombre": "Coquimbo"
+    },
+    {
+        "id": 8,
+        "nombre": "Curicó"
+    },
+    {
+        "id": 9,
+        "nombre": "Iquique"
+    },
+    {
+        "id": 10,
+        "nombre": "La Serena"
+    },
+    {
+        "id": 11,
+        "nombre": "Los Ángeles"
+    },
+    {
+        "id": 12,
+        "nombre": "Osorno"
+    },
+    {
+        "id": 13,
+        "nombre": "Puerto Montt"
+    },
+    {
+        "id": 14,
+        "nombre": "Punta Arenas"
+    },
+    {
+        "id": 15,
+        "nombre": "Quillota"
+    },
+    {
+        "id": 16,
+        "nombre": "Rancagua"
+    },
+    {
+        "id": 17,
+        "nombre": "San Antonio"
+    },
+    {
+        "id": 18,
+        "nombre": "Santiago"
+    },
+    {
+        "id": 19,
+        "nombre": "Talca"
+    },
+    {
+        "id": 20,
+        "nombre": "Talcahuano"
+    },
+    {
+        "id": 21,
+        "nombre": "Temuco"
+    },
+    {
+        "id": 22,
+        "nombre": "Valdivia"
+    },
+    {
+        "id": 23,
+        "nombre": "Valparaíso"
+    },
+    {
+        "id": 24,
+        "nombre": "Viña del Mar"
+    }
+]
